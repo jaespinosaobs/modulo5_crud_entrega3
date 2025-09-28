@@ -1,0 +1,23 @@
+{
+  "name": "modulo5_crud",
+  "version": "1.0.0",
+  "description": "App de CRUD para el desarrollo de las actividades del módulo",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "keywords": [
+    "CRUD"
+  ],
+  "author": "Jorge Adoney Espinosa Gómez",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb-memory-server": "^10.2.1",
+    "mongoose": "^8.18.2",
+    "validator": "^13.12.0"
+  }
+}
